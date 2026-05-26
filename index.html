@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>頑固一徹・極みラーメン</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav">
+    <p class="nav__logo">KODAWARI RAMEN</p>
+    <ul class="nav__links">
+      <li><a href="#hero">TOP</a></li>
+      <li><a href="#menu">メニュー</a></li>
+      <li><a href="#info">店舗情報</a></li>
+    </ul>
+  </nav>
+
+  <!-- ヒーロー：看板メニューの醤油ラーメン -->
+  <section class="hero" id="hero">
+    <div class="hero__image">
+      <img src="kiwamisyouyu.png" alt="極み醤油ラーメン">
+    </div>
+    <div class="hero__title">
+      <h1>
+        <span>— 魂の一杯 —</span>
+        頑固一徹<br>極みラーメン
+      </h1>
+    </div>
+    <div class="hero__tagline">
+      <p>最後の一滴まで、魂を込めた至高の一杯。<br>
+         豚骨を18時間炊き上げた黄金スープと、<br>
+         職人が手打ちする自家製麺が織りなす<br>
+         唯一無二のハーモニー。</p>
+      <a href="#menu" class="hero__btn">メニューを見る</a>
+    </div>
+  </section>
+
+  <!-- こだわり -->
+  <section class="features">
+    <div class="feature">
+      <span class="feature__icon">🍖</span>
+      <h2 class="feature__title">18時間炊きスープ</h2>
+      <p class="feature__text">厳選した豚骨・鶏ガラを弱火でじっくり18時間。雑味のない、深くまろやかな黄金スープ。</p>
+    </div>
+    <div class="feature">
+      <span class="feature__icon">🌾</span>
+      <h2 class="feature__title">毎朝手打ち自家製麺</h2>
+      <p class="feature__text">北海道産小麦を毎朝仕込み、職人が手打ちで仕上げる。スープとの絡みを計算した唯一無二の食感。</p>
+    </div>
+    <div class="feature">
+      <span class="feature__icon">🧂</span>
+      <h2 class="feature__title">秘伝のタレ</h2>
+      <p class="feature__text">創業から受け継ぐ秘伝のタレは醤油・味噌・塩の三種。スープの旨みを最大限に引き出す門外不出の配合。</p>
+    </div>
+  </section>
+
+  <!-- メニュー -->
+  <section class="menu" id="menu">
+    <h2 class="section-title"><span>— MENU —</span>おすすめメニュー</h2>
+    <div class="menu__grid">
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="kiwamisyouyu.png" alt="極み醤油ラーメン">
+        </div>
+        <div class="menu-card__body">
+          <h3 class="menu-card__name">極み醤油ラーメン</h3>
+          <p class="menu-card__desc">黄金スープに秘伝の醤油タレを合わせた、当店の看板メニュー。</p>
+          <p class="menu-card__price">¥980</p>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="noukoumiso.png" alt="濃厚味噌ラーメン">
+        </div>
+        <div class="menu-card__body">
+          <h3 class="menu-card__name">濃厚味噌ラーメン</h3>
+          <p class="menu-card__desc">北海道産味噌をブレンドした、コク深い一杯。寒い日にも体の芯から温まる。</p>
+          <p class="menu-card__price">¥1,050</p>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="tinntansio.png" alt="清湯塩らーめん">
+        </div>
+        <div class="menu-card__body">
+          <h3 class="menu-card__name">清湯塩らーめん</h3>
+          <p class="menu-card__desc">澄んだスープの旨みをそのまま味わう、シンプルにして最高峰の塩ラーメン。</p>
+          <p class="menu-card__price">¥950</p>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="toripaitan.png" alt="鶏白湯ラーメン">
+        </div>
+        <div class="menu-card__body">
+          <h3 class="menu-card__name">鶏白湯ラーメン</h3>
+          <p class="menu-card__desc">鶏ガラをじっくり炊き上げたクリーミーな白湯スープ。まろやかな旨みが口いっぱいに広がる。</p>
+          <p class="menu-card__price">¥1,080</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 店舗情報 -->
+  <section class="info" id="info">
+    <h2 class="section-title"><span>— INFO —</span>店舗情報</h2>
+    <div class="info__grid">
+      <div class="info__map">
+        <div class="info__map-placeholder">MAP</div>
+      </div>
+      <dl class="info__detail">
+        <div class="info__row">
+          <dt>店名</dt>
+          <dd>頑固一徹 極みラーメン</dd>
+        </div>
+        <div class="info__row">
+          <dt>住所</dt>
+          <dd>東京都渋谷区〇〇町1-2-3</dd>
+        </div>
+        <div class="info__row">
+          <dt>営業時間</dt>
+          <dd>11:00 〜 22:00（LO 21:30）</dd>
+        </div>
+        <div class="info__row">
+          <dt>定休日</dt>
+          <dd>火曜日</dd>
+        </div>
+        <div class="info__row">
+          <dt>電話</dt>
+          <dd>03-0000-0000</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 KODAWARI RAMEN. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
